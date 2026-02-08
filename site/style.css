@@ -1,0 +1,390 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #1a1a1a;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #ff4757;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1500x800');
+    background-size: cover;
+}
+
+.cta-button {
+    background-color: #ff4757;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff6b81;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.card {
+    background: #2f3542;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff;
+    cursor: pointer;
+    /* Neon Parlama Efekti */
+    text-shadow: 0 0 10px #ff4757, 0 0 20px #ff4757;
+    transition: 0.3s;
+}
+
+.logo span {
+    color: #ff4757; /* MC kısmı farklı renk olsun */
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+}
+
+.logo:hover {
+    transform: scale(1.1); /* Üstüne gelince hafif büyüsün */
+    text-shadow: 0 0 20px #ff4757, 0 0 40px #ff4757;
+}
+
+/* Sayfanın yumuşak kaymasını sağlar */
+html {
+    scroll-behavior: smooth;
+}
+
+.features-detail {
+    min-height: 100vh; /* Bölümün tam ekran kaplamasını sağlar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #121212;
+    padding: 50px;
+    text-align: center;
+}
+
+.features-detail h2 {
+    font-size: 3rem;
+    color: #ff4757;
+    text-shadow: 0 0 15px rgba(255, 71, 87, 0.5);
+    margin-bottom: 30px;
+}
+
+.content-box {
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 15px;
+    border-left: 5px solid #ff4757;
+    max-width: 800px;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.content-box strong {
+    color: #ff4757;
+}
+
+.signature {
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-style: italic;
+    color: #888;
+}
+
+/* IP Bölümü Genel Tasarımı */
+.ip-section {
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding: 50px 20px;
+}
+
+.ip-container {
+    text-align: center;
+    background: #252525;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #ff4757;
+    box-shadow: 0 0 20px rgba(255, 71, 87, 0.2);
+    width: 100%;
+    max-width: 600px;
+}
+
+.ip-container h2 {
+    color: #fff;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.ip-box {
+    background: #000;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.ip-box p {
+    font-size: 1.4rem;
+    margin: 10px 0;
+    color: #ff4757;
+    font-family: 'Courier New', Courier, monospace; /* IP adresi daha teknik görünsün */
+}
+
+.ip-box strong {
+    color: #fff;
+}
+
+.status-text {
+    color: #888;
+    font-style: italic;
+}
+
+/* Header'daki butonun link gibi davranmaması için */
+.cta-button {
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Discord Butonu Özel Stili */
+.discord-btn {
+    background-color: #5865F2; /* Discord'un orijinal mor-mavi rengi */
+    color: white !important; /* Yazı rengi beyaz */
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(88, 101, 242, 0.3);
+}
+
+.discord-btn:hover {
+    background-color: #4752c4; /* Üzerine gelince biraz daha koyulaşır */
+    transform: translateY(-2px); /* Hafifçe yukarı zıplar */
+    box-shadow: 0 6px 20px rgba(88, 101, 242, 0.5);
+}
+
+/* Menü elemanlarının yan yana düzgün durması için */
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Butonlar arası boşluk */
+    list-style: none;
+}
+
+/* Reklam Butonu Özel Stili */
+.reklam-btn {
+    background-color: #ff9f43; /* Turuncu/Altın tonu */
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 159, 67, 0.3);
+}
+
+.reklam-btn:hover {
+    background-color: #ffb142;
+    transform: scale(1.05); /* Üzerine gelince hafif büyüsün */
+    box-shadow: 0 0 20px rgba(255, 159, 67, 0.6);
+    text-shadow: 0 0 5px #fff;
+}
+
+/* Menüdeki boşlukları korumak için */
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 12px; 
+    list-style: none;
+}
+
+.stats-bar {
+    background: #000;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    border-top: 2px solid #ff4757;
+    border-bottom: 2px solid #ff4757;
+    margin-top: 50px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.stat-item strong {
+    color: #ff4757;
+}
+
+/* Yanıp sönen yeşil nokta (Aktif efekti) */
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #2ed573;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 8px #2ed573;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+/* Yan Reklamlar Genel Stil */
+.side-ad {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #2ed573; /* Minecraft Çimen Yeşili */
+    color: #000;
+    padding: 10px 5px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.2rem;
+    white-space: nowrap;
+    z-index: 1000;
+    border: 3px solid #000;
+    box-shadow: 5px 5px 0px #1a1a1a;
+    writing-mode: vertical-rl; /* Yazıyı dikey yapar */
+    text-orientation: mixed;
+}
+
+.left-ad {
+    left: 0;
+    border-radius: 0 10px 10px 0;
+    animation: pulse-green 2s infinite;
+}
+
+.right-ad {
+    right: 0;
+    border-radius: 10px 0 0 10px;
+    background-color: #ff4757; /* Dikkat çekmesi için sağ taraf kırmızı */
+    animation: pulse-red 2s infinite;
+}
+
+/* Yanıp sönme efektleri */
+@keyframes pulse-green {
+    0% { box-shadow: 0 0 0px #2ed573; }
+    50% { box-shadow: 0 0 20px #2ed573; }
+    100% { box-shadow: 0 0 0px #2ed573; }
+}
+
+@keyframes pulse-red {
+    0% { box-shadow: 0 0 0px #ff4757; }
+    50% { box-shadow: 0 0 20px #ff4757; }
+    100% { box-shadow: 0 0 0px #ff4757; }
+}
+
+/* Mobil cihazlarda ekranı kapatmaması için gizleyelim */
+@media (max-width: 1000px) {
+    .side-ad {
+        display: none;
+    }
+}
+
+/* Market Butonu Stili (Altın Sarısı) */
+.market-btn {
+    background-color: #f1c40f;
+    color: #000 !important;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Modal (Pencere) Tasarımı */
+.modal {
+    display: none; /* Başlangıçta gizli */
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    margin: 15% auto;
+    padding: 40px;
+    border: 3px solid #f1c40f;
+    width: 400px;
+    text-align: center;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 0 30px rgba(241, 196, 15, 0.3);
+}
+
+.coming-soon {
+    color: #f1c40f;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(241, 196, 15, 0.5);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+}

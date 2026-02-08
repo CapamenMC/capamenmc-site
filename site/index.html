@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oyunumun Dünyası</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="side-ad left-ad">
+    <span>KOŞUN! CapamenMC AÇILDI!</span>
+</div>
+<div class="side-ad right-ad">
+    <span>YENİ SÜRÜM 1.21.11 AKTİF!</span>
+</div>
+
+    <nav>
+    <div class="logo">Capamen<span>MC</span></div>
+    <ul>
+        <li><a href="#">Ana Sayfa</a></li>
+        <li><a href="#ozellikler-bolumu">Özellikler</a></li>
+        <li><a href="javascript:void(0)" class="market-btn" onclick="openMarket()">Market</a></li>
+        <li><a href="https://discord.gg/4kfJSXMamS" target="_blank" class="reklam-btn">Reklam</a></li>
+        <li><a href="https://discord.gg/8PRK3wMJkC" target="_blank" class="discord-btn">Discord</a></li>
+    </ul>
+</nav>
+
+<div id="market-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeMarket()">&times;</span>
+        <h2 class="coming-soon">YAKINDA GELECEK</h2>
+        <p>CapamenMC marketi şu an yapım aşamasındadır. Çok yakında efsane eşyalarla burada olacağız!</p>
+    </div>
+</div>
+
+    <header>
+    <h1>Maceraya Hazır Mısın?</h1>
+    <p>Siteme Hoş geldin Keyfine bak. Şimdi keşfetmeye başla!</p>
+    <a href="#sunucu-bilgi" class="cta-button">Hemen Oyna</a>
+</header>
+
+<section id="sunucu-bilgi" class="ip-section">
+    <div class="ip-container">
+        <h2>SUNUCU BİLGİLERİ</h2>
+        <div class="ip-box">
+            <p><strong>Sunucu IP:</strong> CaportaMC.aternos.me</p>
+            <p><strong>Sürüm:</strong> 1.21.11</p>
+        </div>
+        <p class="status-text">Sunucumuz şu an aktif, seni bekliyoruz!</p>
+    </div>
+</section>
+
+</body>
+</html>
+
+<li><a href="#ozellikler-bolumu">Özellikler</a></li>
+
+<section id="ozellikler-bolumu" class="features-detail">
+    <h2>ÖZELLİKLER</h2>
+    <div class="content-box">
+        <p>Minecraft sunucumuzda <strong>hile koruması, xray, fly</strong> gibi hile tarzı şeyler engelli durumdadır. Sunucumuzda güvenli bir şekilde takılabilirsiniz.</p>
+        <p>Eğer içiniz rahat etmiyorsa Discord'tan <strong>capapromc</strong> ismiyle beni arkadaş ekleyin, size sunucu panelinin resmini atayım.</p>
+        <p class="signature">Saygılarımla,<br><strong>- ÜST SUNUCU YETKİLİSİ</strong></p>
+    </div>
+</section>
+
+<section class="stats-bar">
+    <div class="stat-item">
+        <span class="dot"></span>
+        <p>Sunucu Durumu: <strong>AKTİF</strong></p>
+    </div>
+    <div class="stat-item">
+        <i class="fas fa-users"></i>
+        <p>Aktif Oyuncu: <strong id="player-count">128</strong> / 500</p>
+    </div>
+    <div class="stat-item">
+        <i class="fas fa-clock"></i>
+        <p>Gecikme (Ping): <strong>14ms</strong></p>
+    </div>
+</section>
+
+<script>
+    // Oyuncu sayısını rastgele küçük miktarlarda değiştirir (Simülasyon)
+    setInterval(() => {
+        const countElement = document.getElementById('player-count');
+        let currentCount = parseInt(countElement.innerText);
+        let change = Math.floor(Math.random() * 5) - 2; // -2 ile +2 arası değişim
+        countElement.innerText = currentCount + change;
+    }, 3000);
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
